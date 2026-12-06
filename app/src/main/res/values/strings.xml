@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drandi-TN</string>
+    <string name="vpn_session">Signal Network</string>
+    <string name="notif_vpn_title">Drandi-TN</string>
+    <string name="notif_vpn_text">Network active</string>
+    <string name="ch_vpn">signal_vpn</string>
+    <string name="ch_vpn_name">Signal Network</string>
+    <string name="hotkey_service_desc">Lets Drandi-TN read the keyboard keys you assigned to its shortcuts (Freeze, Ghost, Teleport, hide buttons, pause) while another app is open. Any other key is ignored and nothing is stored.</string>
+    <string name="hotkey_service_label">Drandi-TN keyboard shortcuts</string>
+</resources>
